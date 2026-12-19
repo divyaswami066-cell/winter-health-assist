@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Admin Login | Winter Health Assist</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="page-soft">
+<header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✚</span><span>Winter Health <b>Assist</b></span></a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="/">Home</a><a href="/booking.html">Book Appointment</a><a href="/booking.html#track">Track Appointment</a><a class="active nav-login" href="/login.html">Admin Login <span>↗</span></a></div>
+</nav></header>
+<main class="login-main container">
+    <section class="panel login-panel">
+        <div class="login-emblem">✚</div>
+        <span class="eyebrow">STAFF ACCESS</span>
+        <h1>Welcome <span>back.</span></h1>
+        <p>Sign in to manage appointments and patient queues.</p>
+        <div id="login-message" class="message" role="alert" aria-live="polite" hidden></div>
+        <form id="login-form">
+            <label class="field">Admin username<input name="username" type="text" autocomplete="username" required></label>
+            <label class="field">Password<input name="password" type="password" autocomplete="current-password" required></label>
+            <button class="button button-primary submit-button" type="submit"><span class="button-label">Sign in securely</span><span class="button-spinner" hidden></span><span aria-hidden="true">→</span></button>
+        </form>
+        <a class="login-back" href="/">← Back to Winter Health Assist</a>
+    </section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="brand brand-footer" href="/"><span class="brand-mark">✚</span><span>Winter Health <b>Assist</b></span></a><p>Thoughtful healthcare for the colder months.</p><span>© 2026 Winter Health Assist</span></div></footer>
+<script src="/js/login.js" defer></script>
+</body>
+</html>

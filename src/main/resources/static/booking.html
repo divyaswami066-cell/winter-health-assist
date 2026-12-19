@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="description" content="Book or track an appointment with Winter Health Assist.">
+    <title>Book an Appointment | Winter Health Assist</title>
+    <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Manrope:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="/css/style.css">
+</head>
+<body class="page-soft">
+<header class="site-header"><nav class="nav container" aria-label="Main navigation">
+    <a class="brand" href="/"><span class="brand-mark" aria-hidden="true">✚</span><span>Winter Health <b>Assist</b></span></a>
+    <button class="nav-toggle" aria-label="Open navigation" aria-expanded="false">☰</button>
+    <div class="nav-links"><a href="/">Home</a><a class="active" href="/booking.html">Book Appointment</a><a href="#track">Track Appointment</a><a class="nav-login" href="/login.html">Admin Login <span>↗</span></a></div>
+</nav></header>
+<main class="container page-main">
+    <div class="page-heading"><span class="eyebrow">YOUR NEXT STEP TO FEELING BETTER</span><h1>Let's get you <span>booked in.</span></h1><p>Choose your care team and a convenient appointment time.</p></div>
+    <div class="booking-layout">
+        <section class="panel booking-panel">
+            <div class="panel-heading"><div><span class="panel-kicker">NEW APPOINTMENT</span><h2>Appointment details</h2></div><span class="panel-icon">✚</span></div>
+            <div id="booking-message" class="message" role="status" aria-live="polite" hidden></div>
+            <div id="booking-confirmation" class="confirmation-card" hidden></div>
+            <form id="booking-form">
+                <div class="form-grid">
+                    <label class="field field-full">Patient name<input name="patientName" type="text" maxlength="100" autocomplete="name" placeholder="Your full name" required></label>
+                    <label class="field">Age<input name="age" type="number" min="0" max="120" placeholder="Age" required></label>
+                    <label class="field">Phone number<input name="phone" type="tel" minlength="7" maxlength="25" pattern="(?=(?:[^0-9]*[0-9]){7,})[0-9+() -]{7,25}" autocomplete="tel" placeholder="+1 555 010 1234" required></label>
+                    <label class="field">Doctor name<input name="doctorName" type="text" maxlength="100" placeholder="Doctor's name" required></label>
+                    <label class="field">Department<select name="department" required><option value="">Select a department</option><option>General Medicine</option><option>Respiratory Care</option><option>Pediatrics</option><option>Dermatology</option></select></label>
+                    <label class="field">Appointment date<input name="appointmentDate" type="date" required></label>
+                    <label class="field">Appointment time<input name="appointmentTime" type="time" required></label>
+                    <label class="field field-full">Reason for visit<textarea name="reason" rows="3" maxlength="500" placeholder="Tell us briefly how we can help" required></textarea></label>
+                </div>
+                <button class="button button-primary submit-button" type="submit"><span class="button-label">Confirm appointment</span><span class="button-spinner" hidden></span><span aria-hidden="true">→</span></button>
+                <p class="form-footnote">Your information is used only to manage your appointment.</p>
+            </form>
+        </section>
+        <aside class="booking-aside">
+            <div class="aside-card queue-card"><span class="aside-label">A LITTLE MORE PEACE OF MIND</span><div class="queue-art" aria-hidden="true"><span class="queue-snow">✳</span><div class="queue-circle"><span>✚</span></div><span class="queue-spark">✦</span></div><h3>Your time matters.</h3><p>Every booking gets a unique token. Use it with your private verification code to check your appointment securely.</p><a class="text-link" href="#track">Already booked? Track it <span>→</span></a></div>
+            <div class="aside-note"><span class="aside-note-icon">i</span><p>Waiting times are estimates based on 10 minutes per patient ahead in your doctor's queue.</p></div>
+        </aside>
+    </div>
+    <section id="track" class="panel track-panel">
+        <div class="panel-heading"><div><span class="panel-kicker">QUICK CHECK-IN</span><h2>Track an appointment</h2><p>Enter the token and verification code from your booking confirmation.</p></div><span class="panel-icon track-icon">⌕</span></div>
+        <div id="tracking-message" class="message" role="status" aria-live="polite" hidden></div>
+        <form id="tracking-form" class="track-form">
+            <label class="field">Token number<input name="tokenNumber" type="text" placeholder="WHA-XXXXXXXXXX" pattern="WHA-[A-Fa-f0-9]{10}" required></label>
+            <label class="field">Verification code<input name="verificationCode" type="text" inputmode="numeric" minlength="8" maxlength="8" pattern="[0-9]{8}" placeholder="8-digit code" required></label>
+            <button class="button button-dark submit-button" type="submit"><span class="button-label">Find appointment</span><span class="button-spinner" hidden></span><span aria-hidden="true">→</span></button>
+        </form>
+        <div id="tracking-result" class="tracking-result" hidden></div>
+    </section>
+</main>
+<footer class="site-footer"><div class="container footer-inner"><a class="brand brand-footer" href="/"><span class="brand-mark">✚</span><span>Winter Health <b>Assist</b></span></a><p>Thoughtful healthcare for the colder months.</p><span>© 2026 Winter Health Assist</span></div></footer>
+<script src="/js/booking.js" defer></script><script src="/js/login.js" defer></script>
+</body>
+</html>
